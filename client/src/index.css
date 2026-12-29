@@ -56,6 +56,11 @@
   --color-chat-preview: #9E9797;
   --color-chat-sender: #BABABA;
   --color-chat-placeholder: #A2A2A2;
+
+  /* Toast */
+  --toastify-toast-width: 35vw !important; 
+  --toastify-toast-right: 5% !important;
+  --toastify-toast-top: 5% !important;
 }
 
 
