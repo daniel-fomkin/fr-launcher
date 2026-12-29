@@ -34,12 +34,20 @@ export default function Registration() {
 
     async function registrationFunction(e: React.SubmitEvent<HTMLFormElement>) {
         e.preventDefault();
-        api.post('/auth/register', { username: username, password: password }).then(res => {
-            const { data } : {status: number, data: {message?: string}} = res;
+        api.post('/auth/register', { username: username, password: password }).then( async res => {
+            const { status, data } : {status: number, data: { message?: string, accessToken?: string, refreshToken?: string }} = res;
 
             if(data.message){
                 toast.error(data.message);
             }
+
+            if(status === 201){
+                toast.success("Succesfull register!");
+                window.auth.saveAccess(data.refreshToken);
+                await window.auth.saveToken(data.refreshToken);
+            }
+
+            console.log(window.auth.getAccess())
         })
     }
 
