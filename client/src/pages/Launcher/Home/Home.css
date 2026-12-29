@@ -1,0 +1,31 @@
+.home{
+    background-image: url('/assets/backgrounds/home.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: 80% center;
+    background-color: var(--color-background);
+    transition: 500ms;
+    width: 100%;
+    padding: 55px 47px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.home .game-control{
+    display: flex;
+    gap: 2vw;
+}
+
+.home .game-control button{
+    font-size: 2vw;
+    color: black;
+    background-color: var(--color-play-button);
+    border: 0;
+    border-radius: 20px;
+    padding: 0.5vw 3.4vw;
+    display: flex;
+    cursor: pointer;
+    font-weight: var(--font-weight-semibold);
+}
