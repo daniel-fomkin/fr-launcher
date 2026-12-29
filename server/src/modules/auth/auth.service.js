@@ -36,12 +36,20 @@ async function loginService(data) {
 
     const hashedPassowrd = await getPasswordHashByUsername(username); 
 
+    if(!hashedPassowrd){
+        const err = new Error("Invalid credentials");
+        err.status = 400;
+
+        throw err;
+    }
+
     if(!(await checkData(password, hashedPassowrd))){
         const err = new Error('Invalid credentials');
         err.status = 400;
 
         throw err;
     }
+
 
 
     const userId = await getUserIdByUsername(username);
@@ -63,8 +71,9 @@ async function refreshService(data) {
     notEmpty(refreshToken, "Refresh token");
     const hashedToken = hashRefreshToken(refreshToken);
 
-    const tokenData = await getTokenDataByHash(hashedToken);
 
+
+    const tokenData = await getTokenDataByHash(hashedToken);
     if(!tokenData){
         const err = new Error("This token not exists");
         err.status = 401;
