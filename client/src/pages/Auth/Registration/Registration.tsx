@@ -20,10 +20,6 @@ export default function Registration() {
         setPassword(e.target.value)
     }
 
-    async function registrationRequest() {
-        
-    }
-
     return (
         <div className='auth'>
             <AuthHeader isLogin={false} />
