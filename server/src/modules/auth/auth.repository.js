@@ -12,11 +12,11 @@ async function getUserIdByUsername(username){
 
 async function getPasswordHashByUsername(username) {
     const response = (await database.query("SELECT password_hash FROM users WHERE username=$1", [username])).rows[0];
-
+    
     if(response){
         return response.password_hash
     }
-
+    
     return response
 }
 
