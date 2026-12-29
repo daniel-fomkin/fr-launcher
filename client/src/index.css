@@ -1,0 +1,67 @@
+:root {
+  /* Typography */
+  --font-family-ui: "Inter", system-ui, sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Base colors */
+  --color-background: #000600;
+  --color-header: #182517;
+  --color-accent: #69B757;
+  --color-text: #FFFFFF;
+  --color-text-muted: #AAAFA8;
+  --color-icon: #E3E3E3;
+  --color-text-outline: #000000;
+
+  /* Login and registration */
+  --color-auth-panel: rgba(7, 21, 0, 0.74);
+  --color-auth-input: rgb(217 217 217 / 14%);
+  --color-auth-heading: #7DBD61;
+  --color-auth-link: #39AF24;
+  --color-auth-button: #317216;
+  --color-auth-button-text: #BFFFA4;
+  --color-language-menu: rgb(6 44 4 / 57%);
+  --color-language-option: #163805;
+  --color-language-selected: #2B680C;
+
+  /* Home */
+  --color-home-overlay: rgb(8 49 1 / 55%);
+  --color-play-button: #52BD23;
+  --color-version-select: rgb(164 242 147 / 22%);
+  --color-version-option: rgb(70 127 76 / 61%);
+  --color-dropdown: rgb(36 58 32 / 82%);
+
+  /* Friends */
+  --color-friends-overlay: rgb(10 42 2 / 13%);
+  --color-friends-tab-border: #3D6E39;
+  --color-friends-tab-text: #B9E3AF;
+  --color-friends-tab-active-text: #246D0C;
+  --color-search-background: rgb(125 221 103 / 65%);
+  --color-search-border: #174C15;
+  --color-search-placeholder: #BCBBBB;
+  --color-status-online: #3EFA00;
+  --color-status-offline: #FA0000;
+  --color-request-accept: #8CFF5B;
+  --color-request-decline: #FF7F7F;
+
+  /* Shared navigation and chat */
+  --color-nav-item: rgb(9 22 7 / 48%);
+  --color-chat-overlay: rgb(20 246 227 / 32%);
+  --color-chat-header: rgb(12 25 13 / 55%);
+  --color-chat-composer: #4D7542;
+  --color-chat-bubble: #394F31;
+  --color-chat-preview: #9E9797;
+  --color-chat-sender: #BABABA;
+  --color-chat-placeholder: #A2A2A2;
+}
+
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: var(--font-family-ui);
+  color: var(--color-text);
+}

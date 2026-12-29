@@ -1,0 +1,22 @@
+.auth-input {
+    display: flex;
+    flex-direction: column;
+    width: 65%;
+}
+
+.auth-input span {
+    font-size: 1.25vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.0375vw;
+}
+
+.auth-input input{
+    background-color: var(--color-auth-input);
+    border: 0.2604167vw solid var(--color-accent);
+    border-radius: 0.6770833vw;
+    height: 2.5vw;
+    font-size: 1vw;
+    padding: 0 0.5vw;
+}

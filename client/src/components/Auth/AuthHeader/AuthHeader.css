@@ -1,0 +1,77 @@
+.auth header {
+    background-color: rgba(24, 37, 23, 0.19);
+    border: 0.2vw solid rgba(105, 183, 87, 0.19);
+    width: 45.8vw;
+    display: flex;
+    justify-content: space-between;
+    padding: 1.7vw 1.5vw;
+    border-radius: 30px;
+    align-items: center;
+}
+
+.auth header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 3.125vw;
+    padding: 0;
+}
+
+.auth header nav li a{
+    text-decoration: none;
+    font-size: 2vw;
+    font-style: normal;
+    font-weight: var(--font-weight-regular);
+    line-height: normal;
+    cursor: pointer;
+}
+
+.auth header nav ul li.active a{
+    color: var(--color-auth-link);
+}
+
+
+.auth header > div, .auth header > div span{
+    background-color: transparent;
+}
+
+.auth header > div div[class*=control]{
+    border-radius: 25vw;
+    border-width: 4px;
+}
+
+.auth header > div div[class*=menu]{
+    background-color: var(--color-language-menu);
+    border-radius: 14px;
+    border: 2px solid #FFF;
+
+    & > div{
+        padding: 4px 2px;
+    }
+
+    & > div > div{
+        border: 2px solid white;
+        height: 2.5vw;
+        border-radius: 14px;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        cursor:pointer;
+    }
+}
+
+.auth header > div *{
+    flex-direction: row-reverse;
+    color: white;
+    font-size: 1.6vw;
+}
+
+.auth .css-hlgwow{
+    padding-left: 0;
+}
+
+.auth header > div svg{
+    width: 2.3vw !important;
+    height: 2vw !important;
+}
+
+
